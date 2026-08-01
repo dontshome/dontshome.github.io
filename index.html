@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nickali — PC Repair in Lewiston &amp; Auburn</title>
+<meta name="description" content="Computer repair in Lewiston and Auburn, Maine. Flat rates, I come to you, and I work on machines other shops won't touch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=IBM+Plex+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EDEFF2;
+  --card:#FFFFFF;
+  --ink:#16191E;
+  --muted:#5A6472;
+  --signal:#E8871E;
+  --deep:#0F4C5C;
+  --line:#D3D8DF;
+  --measure:64rem;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Source Sans 3",system-ui,-apple-system,sans-serif;
+  font-size:1.0625rem;
+  line-height:1.6;
+}
+.wrap{width:100%;max-width:var(--measure);margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0}
+a{color:var(--deep)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+
+/* ---- top bar ---- */
+.bar{background:var(--ink);color:#fff;font-family:"IBM Plex Mono",monospace;font-size:.8125rem;letter-spacing:.04em}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;padding-top:.6rem;padding-bottom:.6rem}
+.bar b{color:var(--signal);font-weight:600}
+
+/* ---- hero ---- */
+.hero{padding:3.5rem 0 2.5rem}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:.8125rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:1rem}
+h1{font-size:clamp(2.25rem,7vw,4rem);font-weight:800;max-width:16ch}
+h1 em{font-style:normal;color:var(--deep)}
+.lede{font-size:clamp(1.125rem,2.4vw,1.375rem);color:var(--muted);max-width:46ch;margin:1.25rem 0 2rem}
+
+.cta-row{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-block;padding:.85rem 1.5rem;border-radius:2px;
+  font-family:Archivo,sans-serif;font-weight:600;font-size:1.0625rem;
+  text-decoration:none;border:2px solid var(--ink);transition:transform .12s ease;
+}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-secondary{background:transparent;color:var(--ink)}
+.btn:hover{transform:translateY(-2px)}
+
+/* ---- SIGNATURE: era strip ---- */
+.era{margin:3rem 0 0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:1.5rem 0}
+.era-label{font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.9rem}
+.era-list{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0;padding:0}
+.era-list li{
+  font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:.9375rem;
+  padding:.35rem .7rem;background:var(--card);border:1px solid var(--line);
+  display:flex;align-items:center;gap:.45rem;
+  opacity:0;transform:translateY(4px);
+  animation:pop .3s ease forwards;
+}
+.era-list li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--signal);flex:none}
+@keyframes pop{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){
+  .era-list li{animation:none;opacity:1;transform:none}
+  .btn{transition:none}
+  .btn:hover{transform:none}
+}
+.era-note{margin:1rem 0 0;font-size:.9375rem;color:var(--muted);max-width:52ch}
+
+/* ---- sections ---- */
+section{padding:3.25rem 0}
+.sec-head{font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.75rem}
+h2{font-size:clamp(1.625rem,4vw,2.25rem);font-weight:800;margin-bottom:1.5rem}
+
+.fix-grid{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+@media(min-width:640px){.fix-grid{grid-template-columns:1fr 1fr}}
+.fix{background:var(--card);padding:1.4rem}
+.fix h3{font-size:1.125rem;font-weight:600;margin-bottom:.35rem}
+.fix p{margin:0;color:var(--muted);font-size:.9688rem}
+
+/* ---- pricing ---- */
+.price-band{background:var(--ink);color:var(--paper)}
+.price-band .sec-head{color:#8A96A6}
+.price-band h2{color:#fff}
+.price-list{list-style:none;margin:0;padding:0;border-top:1px solid #2C333D}
+.price-list li{
+  display:flex;justify-content:space-between;align-items:baseline;gap:1rem;
+  padding:1rem 0;border-bottom:1px solid #2C333D;
+}
+.price-name{font-weight:600}
+.price-name small{display:block;font-weight:400;color:#8A96A6;font-size:.875rem;margin-top:.15rem}
+.price-fig{font-family:"IBM Plex Mono",monospace;font-weight:600;color:var(--signal);white-space:nowrap;font-size:1.0625rem}
+.price-note{margin-top:1.5rem;font-size:.9375rem;color:#8A96A6;max-width:54ch}
+
+/* ---- steps (a real sequence, so numbers earn their place) ---- */
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:1.1rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.steps li::before{
+  content:counter(s);flex:none;width:2.25rem;height:2.25rem;border-radius:50%;
+  background:var(--deep);color:#fff;font-family:"IBM Plex Mono",monospace;font-weight:600;
+  display:flex;align-items:center;justify-content:center;font-size:.9375rem;
+}
+.steps h3{font-size:1.0625rem;font-weight:600;margin-bottom:.2rem}
+.steps p{margin:0;color:var(--muted);font-size:.9688rem}
+
+/* ---- contact ---- */
+.contact{background:var(--deep);color:#fff}
+.contact h2{color:#fff}
+.contact .sec-head{color:#8FC4CF}
+.contact p{color:#D6EAEF;max-width:44ch}
+.contact-lines{list-style:none;margin:1.75rem 0 0;padding:0;display:grid;gap:1rem}
+.contact-lines a{
+  color:#fff;text-decoration:none;font-family:Archivo,sans-serif;
+  font-weight:600;font-size:clamp(1.25rem,4vw,1.75rem);
+  border-bottom:3px solid var(--signal);padding-bottom:.15rem;
+}
+.area{margin-top:2rem;font-family:"IBM Plex Mono",monospace;font-size:.875rem;color:#8FC4CF;letter-spacing:.04em}
+
+footer{padding:2rem 0;font-size:.875rem;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="wrap">
+    <span>LEWISTON &middot; AUBURN &middot; ME</span>
+    <span>Call or text <b>(207) 508-2181</b></span>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Computer repair &middot; I come to you</p>
+    <h1>The one who fixes what the shop told you to <em>throw away</em>.</h1>
+    <p class="lede">Slow laptop, dead desktop, or a machine so old nobody stocks the software for it anymore. Flat prices, no meter running, and I&rsquo;ll tell you straight if it isn&rsquo;t worth fixing.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="tel:+12075082181">Call (207) 508-2181</a>
+      <a class="btn btn-secondary" href="sms:+12075082181">Send a text</a>
+    </div>
+
+    <div class="era">
+      <p class="era-label">Install media on hand for</p>
+      <ul class="era-list" id="eras">
+        <li>Windows 95</li><li>98</li><li>ME</li><li>2000</li><li>XP</li>
+        <li>Vista</li><li>7</li><li>8.1</li><li>10</li><li>11</li>
+        <li>Server 2003&ndash;2016</li><li>Linux</li>
+      </ul>
+      <p class="era-note">Every version, both 32-bit and 64-bit, with the drivers and service packs to match. If your machine still runs the one program your work depends on, I can usually keep it running.</p>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <p class="sec-head">What I fix</p>
+    <h2>Most jobs are done the same day.</h2>
+    <div class="fix-grid">
+      <div class="fix"><h3>It got slow</h3><p>Startup junk, failing hard drive, overheating, or a machine that just needs a clean install and its files put back.</p></div>
+      <div class="fix"><h3>Viruses and pop-ups</h3><p>Removal, plus setting things up so it doesn&rsquo;t happen again next month.</p></div>
+      <div class="fix"><h3>It won&rsquo;t turn on</h3><p>No power, no display, blue screens, boot loops. I find out what died before you spend money on a new one.</p></div>
+      <div class="fix"><h3>Upgrades</h3><p>SSD, memory, graphics card. Buy the part yourself and I&rsquo;ll put it in &mdash; that way you pay no markup and no sales tax.</p></div>
+      <div class="fix"><h3>Files you thought were gone</h3><p>Photos and documents pulled off a drive that won&rsquo;t boot, before the machine gets wiped.</p></div>
+      <div class="fix"><h3>Old and stubborn machines</h3><p>XP and older kit still running a shop tool, a register, or a piece of equipment. This is the work most places turn down.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="price-band">
+  <div class="wrap">
+    <p class="sec-head">Pricing</p>
+    <h2>Flat rates. You know the number before I start.</h2>
+    <ul class="price-list">
+      <li><span class="price-name">Look at it and tell you what&rsquo;s wrong<small>Free if I do the repair</small></span><span class="price-fig">$20</span></li>
+      <li><span class="price-name">Virus removal and tune-up<small>Cleaned out and running right again</small></span><span class="price-fig">$60&ndash;80</span></li>
+      <li><span class="price-name">Windows reinstall<small>Your files backed up and put back</small></span><span class="price-fig">$80&ndash;100</span></li>
+      <li><span class="price-name">Install a part you bought<small>SSD, memory, graphics card</small></span><span class="price-fig">$40&ndash;60</span></li>
+      <li><span class="price-name">File recovery from a dead drive<small>Quoted after I see it</small></span><span class="price-fig">from $60</span></li>
+      <li><span class="price-name">Coming to you in Lewiston or Auburn</span><span class="price-fig">$0</span></li>
+    </ul>
+    <p class="price-note">If it turns out the repair costs more than the computer is worth, I&rsquo;ll say so and you owe me nothing.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="sec-head">How it goes</p>
+    <h2>Four steps, no surprises.</h2>
+    <ol class="steps">
+      <li><div><h3>You call or text</h3><p>Tell me what it&rsquo;s doing. Most of the time I can guess the problem right there.</p></div></li>
+      <li><div><h3>I come look at it</h3><p>Anywhere in Lewiston or Auburn, no trip charge.</p></div></li>
+      <li><div><h3>I give you the price first</h3><p>A flat number, before any work starts. You say yes or no.</p></div></li>
+      <li><div><h3>You pay when it works</h3><p>Cash, Venmo, or PayPal. Not before it&rsquo;s running.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap">
+    <p class="sec-head">Get it looked at</p>
+    <h2>Tell me what it&rsquo;s doing.</h2>
+    <p>Texting is usually fastest. Include the make of the computer if you know it.</p>
+    <ul class="contact-lines">
+      <li><a href="tel:+12075082181">(207) 508-2181</a></li>
+      <li><a href="mailto:dontshome49@gmail.com">dontshome49@gmail.com</a></li>
+    </ul>
+    <p class="area">SERVING LEWISTON &middot; AUBURN &middot; SABATTUS &middot; GREENE &middot; LISBON</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Nickali &mdash; PC repair, Lewiston &amp; Auburn, Maine.</div>
+</footer>
+
+<script>
+// Stagger the era chips on load; skipped entirely when reduced motion is set.
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items = document.querySelectorAll('#eras li');
+  items.forEach(function(li,i){
+    li.style.animationDelay = reduce ? '0s' : (i*0.055)+'s';
+  });
+})();
+</script>
+</body>
+</html>
